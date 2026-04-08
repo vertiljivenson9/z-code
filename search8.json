@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s9z6a6/clawcode_cleanroom_rewrite_of_the_leaked_claude",
+    "name": "ClawCode - Cleanroom rewrite of the leaked Claude Code in Rust",
+    "snippet": "ClawCode - Cleanroom rewrite of the leaked Claude Code in Rust ... Sorry, this post was deleted by the person who originally posted it. Claw‑Code: Clean Rewrite of Claude's Harness (with legal caveats) Claude Code got leaked. So I rebuilt it in Rust. It's faster and open ... More results from www.reddit.com",
+    "host_name": "www.reddit.com",
+    "rank": 0,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://wavespeed.ai/blog/posts/what-is-claw-code",
+    "name": "What Is Claw Code? The Claude Code Rewrite Explained",
+    "snippet": "claw-code is a clean-room Python rewrite of Claude Code's agent harness. Here's what it is, how it happened, and what builders need to know.",
+    "host_name": "wavespeed.ai",
+    "rank": 1,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://claw-code.io",
+    "name": "ClawCode — Open Source Claude Code Rewrite in Python & Rust",
+    "snippet": "ClawCode is the clean-room Python & Rust rewrite of Claude Code. 100K GitHub stars in 24 hours. Free, open-source, DMCA-proof. Model-agnostic AI coding ...\nClawCode is the clean-room Python & Rust rewrite of Claude Code. 100K GitHub stars in 24 hours. Free, open-source, DMCA-proof. Model-agnostic AI coding agent.",
+    "host_name": "claw-code.io",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/issues/22340",
+    "name": "[FEATURE] Rewrite Claude Code Client in the V Programming",
+    "snippet": "PR feat: Complete Rust rewrite of Claude Code #11583's benchmarks: Metric, Current (TypeScript/Bun), Rust Rewrite. Binary/distribution size ... Missing: ClawCode cleanroom",
+    "host_name": "github.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://git.axenov.dev/Museum/claude-code/src/commit/a91e855d226b6cd42eba65a7d63738899d6d810e",
+    "name": "Museum/claude-code - Axenov Lab",
+    "snippet": "The result is a clean-room Python rewrite that captures the architectural patterns of Claude Code's agent harness without copying any ...",
+    "host_name": "git.axenov.dev",
+    "rank": 4,
+    "date": "Apr 4, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://dev.to/embernoglow/anthropic-leaked-the-source-code-of-claude-code-written-in-ts-but-it-was-immediately-rewritten-in-210l",
+    "name": "Anthropic leaked the source code of Claude Code (TS), but it was",
+    "snippet": "Anthropic leaked the source code of Claude Code (TS), but it was immediately rewritten in Python. ... Now rewriting in Rust. Rewriting Project ... Missing: cleanroom | Show results with: cleanroom",
+    "host_name": "dev.to",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://repo-explainer.com/instructkr/claw-code",
+    "name": "instructkr/claw-code: The Clean-Room Agent Harness That Ignited a",
+    "snippet": "Within hours, a clean-room Python rewrite emerged. The goal was to preserve the architectural DNA while explicitly scrubbing the original code to dodge legal ...\ninstructkr/claw-code: The Clean-Room Agent Harness That Ignited a Framework War How a leaked sourcemap birthed a viral Python prototype, and why orchestrating AI at scale demanded a ruthless rewrite in Rust. 8 min read · instructkr / claw-code The project began as a frantic effort to preserve leaked architectural patterns without retaining legally radioactive code.",
+    "host_name": "repo-explainer.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/seavee/ClawCode",
+    "name": "GitHub - seavee/ClawCode: The fastest repo in history to",
+    "snippet": "The result is a clean-room Python rewrite that captures the architectural patterns of Claude Code's agent harness without copying any proprietary source. I'm now actively collaborating with @bellman_ych — the creator of OmX himself — to push this further.",
+    "host_name": "github.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://claw-code.codes",
+    "name": "Claw Code — Open-Source AI Coding Agent Framework",
+    "snippet": "Claw Code is an open-source AI coding agent framework — a clean-room Python and Rust rewrite of the Claude Code architecture. 48k+ GitHub Stars. Multi-agent orchestration, tool-calling, and terminal-native AI development.",
+    "host_name": "claw-code.codes",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://cybernews.com/tech/claude-code-leak-spawns-fastest-github-repo",
+    "name": "Leaked Claude Code source spawns GitHub’s fastest repo",
+    "snippet": "The full source code of Anthropic’s major CLI tool Claude Code was leaked on Tuesday. On Wednesday, a repository called claw-code, born as a mirror that later became a complete rewrite of the Claude Code app, first in Python and later in Rust, crossed 100,000 stars on GitHub.",
+    "host_name": "cybernews.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

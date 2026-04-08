@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://github.com/codeaashu/claude-code",
+    "name": "Claude Code — Leaked Source - GitHub",
+    "snippet": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine ... Missing: clean | Show results with: clean",
+    "host_name": "github.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://cybernews.com/tech/claude-code-leak-spawns-fastest-github-repo",
+    "name": "Leaked Claude Code source spawns GitHub's fastest repo",
+    "snippet": "Claw-code, a clean slate rewrite of leaked Claude Code, is now the fastest growing GitHub repository, reaching 100K stars in one day.",
+    "host_name": "cybernews.com",
+    "rank": 1,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1s9d9j9/claude_code_source_leak_megathread",
+    "name": "Claude Code Source Leak Megathread : r/ClaudeAI - Reddit",
+    "snippet": "We are getting a ton of posts about the Claude Code source code leak so we have set up this temporary Megathread to acommodate and conglomerate ... Thanks to the leaked source code for Claude Code, I used Codex to ... You can now build a fully functional Claude Code executable ... More results from www.reddit.com",
+    "host_name": "www.reddit.com",
+    "rank": 2,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.the-ai-corner.com/p/claude-code-source-code-leaked-2026",
+    "name": "BREAKING: Anthropic just leaked Claude Code's entire source code",
+    "snippet": "Claude Code's full source code leaked via a npm source map. 44 hidden feature flags, 20 unshipped features, leaked prompts, ...",
+    "host_name": "www.the-ai-corner.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://claudefa.st/blog/guide/mechanics/claude-code-source-leak",
+    "name": "Claude Code Source Code Leak: Everything Found in 512K Lines",
+    "snippet": "Full breakdown of the Claude Code npm source map leak. 512K lines, 44 feature flags, Undercover Mode, KAIROS, and model codenames revealed.",
+    "host_name": "claudefa.st",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm",
+    "name": "The Great Claude Code Leak of 2026: Accident, Incompetence, or",
+    "snippet": "TL;DR: On March 31, 2026, Anthropic accidentally shipped the entire source code of Claude Code to the public npm registry via a single ...",
+    "host_name": "dev.to",
+    "rank": 5,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://denser.ai/blog/claude-code-leak",
+    "name": "The Great Claude Code Leak of March 31, 2026 - Denser.ai",
+    "snippet": "\"Claude code source code has been leaked via a map file in their npm registry!\" — along with a direct download link. The tweet reached 16–28.8 ...",
+    "host_name": "denser.ai",
+    "rank": 6,
+    "date": "Apr 5, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://blog.kilo.ai/p/claude-code-source-leak-a-timeline",
+    "name": "Claude Code Source Leak: A Timeline - by Darko - Kilo Blog",
+    "snippet": "On March 31, 2026, security researcher Chaofan Shou posted on X that Anthropic had accidentally published the full source code of Claude ...",
+    "host_name": "blog.kilo.ai",
+    "rank": 7,
+    "date": "Apr 2, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://layer5.io/blog/engineering/the-claude-code-source-leak-512000-lines-a-missing-npmignore-and-the-fastest-growing-repo-in-github-history",
+    "name": "The Claude Code Source Leak - Layer5",
+    "snippet": "On March 31, 2026, Anthropic accidentally published the entire source code of Claude Code - its flagship AI coding agent - inside an npm ...\nAnthropic accidentally shipped a 59.8 MB source map in its npm package, exposing 512000 lines of Claude Code's TypeScript source.",
+    "host_name": "layer5.io",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://nayakpplaban.medium.com/the-claude-code-source-leak-and-github-repository-mirror-fb46d4449f9f",
+    "name": "The Claude Code Source Leak and GitHub Repository Mirror",
+    "snippet": "The Claude Code source code leak occurred through a map file located within the NPM registry. According to the source, the leak was linked ...",
+    "host_name": "nayakpplaban.medium.com",
+    "rank": 9,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  }
+]

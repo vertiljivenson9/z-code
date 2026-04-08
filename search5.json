@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s9z6a6/clawcode_cleanroom_rewrite_of_the_leaked_claude",
+    "name": "ClawCode - Cleanroom rewrite of the leaked Claude Code in Rust",
+    "snippet": "it's not a clean room rewrite if you have the source. almost impossible to prove that the new copy is untainted. You can now build a fully functional Claude Code executable ... Claude Code: 6 Github repositories to 10x Your Next Project - Reddit More results from www.reddit.com",
+    "host_name": "www.reddit.com",
+    "rank": 0,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/MurrayTom/claude-code",
+    "name": "Claude Code — Leaked Source (2026-03-31) - GitHub",
+    "snippet": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine ...",
+    "host_name": "github.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://algoinsights.medium.com/claude-code-leak-how-anthropic-exposed-its-own-source-code-b45884428e13",
+    "name": "Claude Code Leak: How Anthropic Exposed Its Own Source Code",
+    "snippet": "Claude Code Leak, Python Rewrite Overnight. How one engineer turned chaos into a clean-room system. At around 4 AM on March 31, 2026 ...",
+    "host_name": "algoinsights.medium.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://layer5.io/blog/engineering/the-claude-code-source-leak-512000-lines-a-missing-npmignore-and-the-fastest-growing-repo-in-github-history",
+    "name": "The Claude Code Source Leak - Layer5",
+    "snippet": "On March 31, 2026, Anthropic accidentally published the entire source code of Claude Code - its flagship AI coding agent - inside an npm ...",
+    "host_name": "layer5.io",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://claudefa.st/blog/guide/mechanics/claude-code-source-leak",
+    "name": "Claude Code Source Code Leak: Everything Found in 512K Lines",
+    "snippet": "Full breakdown of the Claude Code npm source map leak. 512K lines, 44 feature flags, Undercover Mode, KAIROS, and model codenames revealed.",
+    "host_name": "claudefa.st",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://cybernews.com/tech/claude-code-leak-spawns-fastest-github-repo",
+    "name": "Leaked Claude Code source spawns GitHub's fastest repo",
+    "snippet": "Claw-code, a clean slate rewrite of leaked Claude Code, is now the fastest growing GitHub repository, reaching 100K stars in one day.",
+    "host_name": "cybernews.com",
+    "rank": 5,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.facebook.com/aicoding2010/videos/t%C3%B3m-t%E1%BA%AFt-d%C3%B2ng-s%E1%BB%B1-ki%E1%BB%87n-claude-code-b%E1%BB%8B-leak-source-code-anthropic/805885185468986",
+    "name": "Tóm tắt dòng sự kiện Claude Code bị leak source code (Anthropic)",
+    "snippet": "- **31/3/2026 (trong vài giờ sau)**: Code được hàng nghìn người tải về, mirror lên GitHub (các repo như tanbiralam/claude-code, ...",
+    "host_name": "www.facebook.com",
+    "rank": 6,
+    "date": "Apr 3, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://eu.36kr.com/en/p/3747613304193796",
+    "name": "Claude Code Source Code \"Rebranded\" Amid Wild Web Cloning",
+    "snippet": "The final result is a Python rewrite that meets the \"clean - room design\" standard. It perfectly replicates the architecture pattern of Claude ...",
+    "host_name": "eu.36kr.com",
+    "rank": 7,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm",
+    "name": "The Great Claude Code Leak of 2026: Accident, Incompetence, or",
+    "snippet": "TL;DR: On March 31, 2026, Anthropic accidentally shipped the entire source code of Claude Code to the public npm registry via a single ...",
+    "host_name": "dev.to",
+    "rank": 8,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.ayautomate.com/blog/claude-code-source-code-leaked-github-2026",
+    "name": "Claude Code Source Code Leaked via npm: What 512K Lines",
+    "snippet": "Anthropic accidentally leaked Claude Code's full source code via an npm source map in version 2.1.88. Here's what the 512,000-line codebase ...",
+    "host_name": "www.ayautomate.com",
+    "rank": 9,
+    "date": "Apr 2, 2026",
+    "favicon": ""
+  }
+]

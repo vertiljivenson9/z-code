@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1s8ifm6/claude_code_source_code_has_been_leaked_via_a_map",
+    "name": "Claude code source code has been leaked via a map file",
+    "snippet": "They're Watching (Your Frustration): The code includes telemetry to track when users swear at Claude to measure frustration, and also tracks how ...\nRecently getting this message: Claude Code has switched from npm to native installer. Run `claude install` or see https://docs.anthropic.com ... i dug through claude code's leaked source and anthropic's ... - Reddit Anthropic Leaked 512,000 Lines of Claude Code Source ... - Reddit More results from www.reddit.com Missing: 512000 | Show results with: 512000",
+    "host_name": "www.reddit.com",
+    "rank": 0,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/the-ai-studio/claude-codes-512-000-lines-of-source-code-leaked-49941dfb13a7",
+    "name": "Claude Code's 512000 Lines of Source Code Leaked",
+    "snippet": "Claude Code leak on March 31, 2026 revealed 512k lines . Learn AI architecture, hidden features, and Anthropic issues.\nThat map file pointed directly to a ZIP archive hosted on Anthropic's own Cloudflare R2 storage bucket, downloadable by anyone with the URL.",
+    "host_name": "medium.com",
+    "rank": 1,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://layer5.io/blog/engineering/the-claude-code-source-leak-512000-lines-a-missing-npmignore-and-the-fastest-growing-repo-in-github-history",
+    "name": "The Claude Code Source Leak",
+    "snippet": "Mar 31, 2026 — Anthropic accidentally shipped a 59.8 MB source map in its npm package, exposing 512000 lines of Claude Code's TypeScript source.",
+    "host_name": "layer5.io",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.facebook.com/thehackernews/posts/-anthropic-accidentally-exposed-512000-lines-of-claude-code-via-an-npm-packaging/1332126082285305",
+    "name": "🔥 Anthropic accidentally exposed 512000 lines of Claude",
+    "snippet": "Anthropic accidentally exposed 512,000 lines of Claude Code via an npm packaging error. The code reveals internal systems like multi-agent ...",
+    "host_name": "www.facebook.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://venturebeat.com/technology/claude-codes-source-code-appears-to-have-leaked-heres-what-we-know",
+    "name": "Claude Code's source code appears to have leaked",
+    "snippet": "Mar 31, 2026 — A 59.8 MB JavaScript source map file ( .map ), intended for internal debugging, was inadvertently included in version 2.1.88 of the @ anthropic ...",
+    "host_name": "venturebeat.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.linkedin.com/posts/interrel_ai-askinggoodquestions-claudecode-activity-7445470111119081472-XGCJ",
+    "name": "Anthropic's Claude Code Leaked 512k Lines of Code",
+    "snippet": "Anthropic accidentally shipped a source map in Claude Code's npm package that exposed 512,000 lines of TypeScript. Within hours, someone ...",
+    "host_name": "www.linkedin.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://thehackernews.com/2026/04/claude-code-tleaked-via-npm-packaging.html",
+    "name": "Claude Code Source Leaked via npm Packaging Error",
+    "snippet": "8 days ago — Claude Code 2.1.88 leak exposed 512000 lines via npm error, fueling supply chain risks and typosquatting attacks.",
+    "host_name": "thehackernews.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://saudishopper.com.sa/en/claude-code-source-leak-npm-source-map",
+    "name": "Claude Code source leak - npm Exposes 512K Lines",
+    "snippet": "Mar 31, 2026 — The leaked codebase — spanning nearly 1,900 TypeScript files and over 512,000 lines of code — was rapidly archived to a public GitHub repository ...",
+    "host_name": "saudishopper.com.sa",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.zscaler.com/blogs/security-research/anthropic-claude-code-leak",
+    "name": "Anthropic Claude Code Leak | ThreatLabz",
+    "snippet": "Mar 31, 2026 — ThreatLabz examines Anthropic's Claude Code leak , and a lure being used to spread Vidar and GhostSocks malware.\nAnthropic Claude Code Leak | ThreatLabz",
+    "host_name": "www.zscaler.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/04/claude-code-source-leak",
+    "name": "Anthropic Accidentally Exposes Claude Code Source via npm",
+    "snippet": "Anthropic's Claude Code CLI had its full TypeScript source exposed after a source map file was accidentally included in version 2.1.88 of ...\nAnthropic Accidentally Exposes Claude Code Source via npm Source Map File",
+    "host_name": "www.infoq.com",
+    "rank": 9,
+    "date": "Apr 6, 2026",
+    "favicon": ""
+  }
+]
