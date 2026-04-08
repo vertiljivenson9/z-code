@@ -88,7 +88,7 @@
   --surface-elevated: #1a1a1a;
 }
 
-/* Light mode override (still dark-ish but slightly lighter) */
+/* Light mode override (always dark for terminal aesthetic) */
 .light {
   --background: #0a0a0a;
   --foreground: #e0e0e0;
@@ -124,10 +124,12 @@
   }
 }
 
-/* Custom scrollbar */
+/* ==========================================
+   Custom Scrollbar (thin, dark, minimal)
+   ========================================== */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
 }
 
 ::-webkit-scrollbar-track {
@@ -135,15 +137,23 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.15);
 }
 
-/* Neon glow utilities */
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.08) transparent;
+}
+
+/* ==========================================
+   Neon Glow Utilities
+   ========================================== */
 .neon-glow {
   box-shadow: 0 0 10px rgba(0, 255, 136, 0.15), 0 0 30px rgba(0, 255, 136, 0.05);
 }
@@ -156,7 +166,9 @@
   box-shadow: 0 0 0 1px rgba(0, 255, 136, 0.3), 0 0 15px rgba(0, 255, 136, 0.1);
 }
 
-/* Pulse animation for status dot */
+/* ==========================================
+   Pulse Animations
+   ========================================== */
 @keyframes pulse-neon {
   0%, 100% {
     box-shadow: 0 0 4px rgba(0, 255, 136, 0.4);
@@ -170,7 +182,9 @@
   animation: pulse-neon 2s ease-in-out infinite;
 }
 
-/* Typing cursor animation */
+/* ==========================================
+   Typing Cursor
+   ========================================== */
 @keyframes blink-cursor {
   0%, 100% { opacity: 1; }
   50% { opacity: 0; }
@@ -183,7 +197,9 @@
   font-weight: 100;
 }
 
-/* Fade-in animation for messages */
+/* ==========================================
+   Fade-in Animation
+   ========================================== */
 @keyframes fade-in-up {
   from {
     opacity: 0;
@@ -199,7 +215,9 @@
   animation: fade-in-up 0.3s ease-out;
 }
 
-/* Code block styles */
+/* ==========================================
+   Code Block Styles
+   ========================================== */
 .code-block-wrapper {
   position: relative;
   border-radius: 8px;
@@ -215,6 +233,7 @@
   line-height: 1.6;
   background: #0d1117 !important;
   border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 0 0 8px 8px;
 }
 
 .code-block-wrapper code {
@@ -222,10 +241,13 @@
   color: #e0e0e0;
 }
 
-/* Markdown content styles */
+/* ==========================================
+   Markdown Content Styles
+   ========================================== */
 .markdown-content h1,
 .markdown-content h2,
-.markdown-content h3 {
+.markdown-content h3,
+.markdown-content h4 {
   margin-top: 16px;
   margin-bottom: 8px;
   font-weight: 600;
@@ -235,10 +257,15 @@
 .markdown-content h1 { font-size: 1.4em; }
 .markdown-content h2 { font-size: 1.2em; }
 .markdown-content h3 { font-size: 1.1em; }
+.markdown-content h4 { font-size: 1em; }
 
 .markdown-content p {
   margin-bottom: 8px;
   line-height: 1.7;
+}
+
+.markdown-content p:last-child {
+  margin-bottom: 0;
 }
 
 .markdown-content ul,
@@ -312,21 +339,128 @@
   font-family: var(--font-geist-mono), 'Fira Code', monospace;
 }
 
-/* Selection styling */
+/* ==========================================
+   Diff Styles
+   ========================================== */
+.diff-added {
+  background: rgba(0, 255, 136, 0.1);
+  border-left: 3px solid rgba(0, 255, 136, 0.4);
+}
+
+.diff-removed {
+  background: rgba(255, 68, 68, 0.1);
+  border-left: 3px solid rgba(255, 68, 68, 0.4);
+}
+
+.diff-added-line {
+  color: #66ffaa;
+  background: rgba(0, 255, 136, 0.08);
+}
+
+.diff-removed-line {
+  color: #ff8888;
+  background: rgba(255, 68, 68, 0.08);
+  text-decoration: line-through;
+}
+
+.diff-context-line {
+  color: #666;
+}
+
+/* ==========================================
+   Selection Styling
+   ========================================== */
 ::selection {
   background: rgba(0, 255, 136, 0.2);
   color: #ffffff;
 }
 
-/* Mobile safe area support */
+/* ==========================================
+   Mobile Safe Area Support
+   ========================================== */
 .safe-bottom {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
-/* Grid pattern background */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* ==========================================
+   Grid Background Pattern
+   ========================================== */
 .grid-bg {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
   background-size: 32px 32px;
+}
+
+/* ==========================================
+   Tool Call Animations
+   ========================================== */
+@keyframes tool-call-enter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tool-call-enter {
+  animation: tool-call-enter 0.25s ease-out;
+}
+
+/* ==========================================
+   Shimmer effect for loading states
+   ========================================== */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.03) 25%,
+    rgba(255, 255, 255, 0.08) 50%,
+    rgba(255, 255, 255, 0.03) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* ==========================================
+   Status indicator animations
+   ========================================== */
+@keyframes status-pulse {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.status-pulse {
+  animation: status-pulse 2s ease-in-out infinite;
+}
+
+/* ==========================================
+   Line number gutter for file content
+   ========================================== */
+.line-number-gutter {
+  user-select: none;
+  text-align: right;
+  padding-right: 1rem;
+  color: rgba(255, 255, 255, 0.2);
+  font-size: 10px;
+  min-width: 3rem;
 }
