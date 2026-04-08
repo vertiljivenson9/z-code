@@ -602,7 +602,7 @@ export default function Home() {
               {isCoordinator ? <ToggleRight className="h-4 w-4" /> : <ToggleLeft className="h-4 w-4" />}
               <span className="hidden sm:inline">Coordinator</span>
             </Button>
-          </TooltipTrigger><TooltipContent side="bottom"><p className="text-xs">Multi-agent orchestration</p></TooltipContent></Tooltip>
+          </TooltipTrigger><TooltipContent side="bottom"><p className="text-xs">Multi-agent orchestration</p></TooltipContent></Tooltip></TooltipProvider>
           {hasMessages && <Button variant="ghost" size="sm" onClick={() => setMessages([])} className="h-8 w-8 p-0 text-gray-500 hover:text-red-400 hover:bg-red-400/5"><Trash2 className="h-4 w-4" /></Button>}
         </div>
       </header>

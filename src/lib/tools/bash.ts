@@ -12,7 +12,7 @@ const execAsync = promisify(exec);
 
 const DANGEROUS_PATTERNS = [
   /\brm\s+(-[rfRF]+\s+)?\/\b/,      // rm -rf /
-  /\brm\s+(-[rfRF]+\s+)?\*/b/,       // rm -rf *
+  /\brm\s+(-[rfRF]+\s+)?\*\//,       // rm -rf *
   /\bmkfs\b/,                         // format filesystem
   /\bdd\s+if=.*of=\/dev\//,          // dd to device
   />\s*\/dev\/sd[a-z]/,               // write to disk
