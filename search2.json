@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://techcrunch.com/2026/04/01/anthropic-took-down-thousands-of-github-repos-trying-to-yank-its-leaked-source-code-a-move-the-company-says-was-an-accident",
+    "name": "Anthropic took down thousands of GitHub repos trying to yank its",
+    "snippet": "Anthropic accidentally caused thousands of code repositories on GitHub to be taken down while trying to pull copies of its most popular ...",
+    "host_name": "techcrunch.com",
+    "rank": 0,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.zscaler.com/blogs/security-research/anthropic-claude-code-leak",
+    "name": "Anthropic Claude Code Leak | ThreatLabz - Zscaler, Inc.",
+    "snippet": "On March 31, 2026, Anthropic accidentally exposed the full source code of Claude Code (its flagship terminal-based AI coding agent) through a ...",
+    "host_name": "www.zscaler.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/technology/comments/1saguiz/anthropic_took_down_thousands_of_github_repos",
+    "name": "Anthropic took down thousands of GitHub repos trying to yank its",
+    "snippet": "Entire Claude Code CLI source code leaks thanks to exposed map file | 512,000 lines of code that competitors and hobbyists will be studying for ... i dug through claude code's leaked source and anthropic's ... - Reddit Anthropic issues copyright takedown requests to remove ... - Reddit More results from www.reddit.com",
+    "host_name": "www.reddit.com",
+    "rank": 2,
+    "date": "Apr 2, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.techradar.com/pro/security/anthropic-confirms-it-leaked-512-000-lines-of-claude-code-source-code-spilling-some-of-its-biggest-secrets",
+    "name": "Anthropic confirms it leaked Claude Code source code - TechRadar",
+    "snippet": "Anthropic employee accidentally leaked Claude Code source via npm map file; Leak exposed 1,900 TypeScript files with 500K+ lines of code, ...",
+    "host_name": "www.techradar.com",
+    "rank": 3,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/@mayhemcode/claude-codes-source-code-just-leaked-here-s-what-actually-happened-a26c29a6b2f0",
+    "name": "Claude Code Source Code Leaked: What Happened Explained",
+    "snippet": "Anthropic accidentally published the full internal source code for Claude Code — their most popular product to the public npm registry. And it ...",
+    "host_name": "medium.com",
+    "rank": 4,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.firstpost.com/tech/anthropic-accidentally-removes-thousands-of-github-projects-while-removing-leaked-claude-code-13995685.html",
+    "name": "Anthropic accidentally removes thousands of GitHub projects while",
+    "snippet": "Anthropic mistakenly triggered mass GitHub takedowns while removing leaked Claude Code. This has reportedly affected over 8,000 repositories.",
+    "host_name": "www.firstpost.com",
+    "rank": 5,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://layer5.io/blog/engineering/the-claude-code-source-leak-512000-lines-a-missing-npmignore-and-the-fastest-growing-repo-in-github-history",
+    "name": "The Claude Code Source Leak - Layer5",
+    "snippet": "Anthropic accidentally shipped a 59.8 MB source map in its npm package, exposing 512000 lines of Claude Code's TypeScript source.\nAnthropic accidentally shipped a 59.8 MB source map in its npm package, exposing 512,000 lines of Claude Code's TypeScript source. The community responded with clean-room rewrites, architectural deep dives, and the fastest repo to 50K stars in GitHub history.",
+    "host_name": "layer5.io",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://thefuturemedia.eu/anthropic-code-leak-triggers-takedown-of-8100-github-repositories",
+    "name": "Anthropic Code Leak Triggers Takedown Of 8100 GitHub Repositories",
+    "snippet": "The takedown request affected around 8,100 repositories, according to GitHub. Affected repositories included forks of Anthropic's public Claude ...",
+    "host_name": "thefuturemedia.eu",
+    "rank": 7,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.mindstudio.ai/blog/claude-code-source-code-leak-8-hidden-features",
+    "name": "Claude Code Source Code Leak: 8 Hidden Features You Can Use",
+    "snippet": "Anthropic accidentally leaked Claude Code's source code. Here are 8 practical insights from the leak that will change how you use Claude Code ... Missing: thousands | Show results with: thousands",
+    "host_name": "www.mindstudio.ai",
+    "rank": 8,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://thehackernews.com/2026/04/claude-code-tleaked-via-npm-packaging.html",
+    "name": "Claude Code Source Leaked via npm Packaging Error, Anthropic",
+    "snippet": "Anthropic on Tuesday confirmed that internal code for its popular artificial intelligence (AI) coding assistant, Claude Code, had been inadvertently released due to a human error.",
+    "host_name": "thehackernews.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

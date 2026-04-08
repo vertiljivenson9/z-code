@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://medium.com/@mayhemcode/claude-codes-source-code-just-leaked-here-s-what-actually-happened-a26c29a6b2f0",
+    "name": "Claude Code Source Code Leaked: What Happened Explained",
+    "snippet": "Several GitHub repositories popped up within hours advertising themselves as “open source Claude Code” or “Claude Code in Rust” or similar.",
+    "host_name": "medium.com",
+    "rank": 0,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm",
+    "name": "The Great Claude Code Leak of 2026: Accident, Incompetence, or",
+    "snippet": "TL;DR: On March 31, 2026, Anthropic accidentally shipped the entire source code of Claude Code to the public npm registry via a single ...",
+    "host_name": "dev.to",
+    "rank": 1,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.the-ai-corner.com/p/claude-code-source-code-leaked-2026",
+    "name": "BREAKING: Anthropic just leaked Claude Code's entire source code",
+    "snippet": "Claude Code's full source code leaked via a npm source map. 44 hidden feature flags, 20 unshipped features, leaked prompts, ... Missing: shared 2025",
+    "host_name": "www.the-ai-corner.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://blog.kilo.ai/p/claude-code-source-leak-a-timeline",
+    "name": "Claude Code Source Leak: A Timeline - by Darko - Kilo Blog",
+    "snippet": "On March 31, 2026, security researcher Chaofan Shou posted on X that Anthropic had accidentally published the full source code of Claude ...",
+    "host_name": "blog.kilo.ai",
+    "rank": 3,
+    "date": "Apr 2, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/leaked-claude-code/leaked-claude-code",
+    "name": "Claude Code — Leaked Source (2026-03-31) - GitHub",
+    "snippet": "Claude Code Unlocked is a local server and command-line interface that turns your computer into a control terminal for the world's most ... Missing: 2025 | Show results with: 2025",
+    "host_name": "github.com",
+    "rank": 4,
+    "date": "Apr 5, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/the-ai-studio/claude-codes-512-000-lines-of-source-code-leaked-49941dfb13a7",
+    "name": "Claude Code's 512000 Lines of Source Code Leaked - Medium",
+    "snippet": "Claude Code leak on March 31, 2026 revealed 512k lines. Learn AI architecture, hidden features, and Anthropic issues.",
+    "host_name": "medium.com",
+    "rank": 5,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://github.com/codeaashu/claude-code",
+    "name": "Claude Code — Leaked Source - GitHub",
+    "snippet": "Claude Code — Leaked Source. The full source code of Anthropic's Claude Code CLI, leaked on March 31, 2026. TypeScript Bun React ... Missing: 2025 | Show results with: 2025",
+    "host_name": "github.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://denser.ai/blog/claude-code-leak",
+    "name": "The Great Claude Code Leak of March 31, 2026 - Denser.ai",
+    "snippet": "The fastest-growing repo in GitHub history hit 50,000 stars in under two hours and accumulated 41,500+ forks. Developers were waking up to ...",
+    "host_name": "denser.ai",
+    "rank": 7,
+    "date": "Apr 5, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/04/01/anthropic-took-down-thousands-of-github-repos-trying-to-yank-its-leaked-source-code-a-move-the-company-says-was-an-accident",
+    "name": "Anthropic took down thousands of GitHub repos trying to yank its",
+    "snippet": "Anthropic took down thousands of GitHub repos trying to yank its leaked source code — a move the company says was an accident. Anthropic ... Missing: 2025 | Show results with: 2025",
+    "host_name": "techcrunch.com",
+    "rank": 8,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://discuss.huggingface.co/t/claude-code-source-leak-production-ai-architecture-patterns-from-512-000-lines/174846",
+    "name": "Claude Code Source Leak: Production AI Architecture Patterns from",
+    "snippet": "On March 31, 2026, Claude Code's entire source code was exposed via npm source map. This analyzes what the codebase reveals about production AI ... Missing: shared | Show results with: shared",
+    "host_name": "discuss.huggingface.co",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]
