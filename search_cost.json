@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.runpod.io/articles/guides/top-cloud-gpu-providers",
+    "name": "Top 12 Cloud GPU Providers for AI and Machine Learning in 2026",
+    "snippet": "Which cloud GPU provider has the cheapest pricing in 2026? ‍Runpod community instances sometimes offer lower prices on older GPUs (for ...",
+    "host_name": "www.runpod.io",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://northflank.com/blog/cheapest-cloud-gpu-providers",
+    "name": "7 cheapest cloud GPU providers in 2026 | Blog - Northflank",
+    "snippet": "Pricing: [H100 from ~$2.25/hr per GPU, A100 80GB from ~$1.57/hr per GPU, A100 40GB from ~$1.15/hr per GPU]. Often up to 60–91% savings compared ... Missing: agent | Show results with: agent",
+    "host_name": "northflank.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.digitalocean.com/resources/articles/leading-ai-cloud-providers",
+    "name": "10 Leading AI Cloud Providers for Developers in 2026 | DigitalOcean",
+    "snippet": "GPU instances - $88.49/hour on-demand for A3-highgpu-8g instance with 8 GPUs, 208 vCPUs, and 1872 GiB RAM. Vertex AI - Custom. Contact Google ...",
+    "host_name": "www.digitalocean.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://getdeploying.com/gpus",
+    "name": "Cloud GPU Pricing - Compare 57 Providers (2026) - GetDeploying",
+    "snippet": "What's the most affordable cloud GPU? Based on our data, the most affordable option is the Nvidia GTX 1660 offered by Salad at $0.04/hour. Missing: coding | Show results with: coding",
+    "host_name": "getdeploying.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://devtk.ai/en/blog/self-hosting-llm-vs-api-cost-2026",
+    "name": "Self-Host LLM vs API: Real Cost Breakdown 2026 - DevTk.AI",
+    "snippet": "Self-hosting Llama 4 on a $2/hr GPU vs GPT-5 API at $1.25/M tokens — breakeven at ~6.8M tokens/month. We compare GPU rental, electricity, ...",
+    "host_name": "devtk.ai",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://aimultiple.com/cloud-gpu-providers",
+    "name": "Top 30 Cloud GPU Providers & Their GPUs in 2026 - AIMultiple",
+    "snippet": "Pricing. GPU instances are billed by the minute, with no extra charges for data ingress or egress. GPU price starts at: $2.39 per hour ...",
+    "host_name": "aimultiple.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://cyfuture.ai/blog/top-cloud-gpu-providers",
+    "name": "Cloud GPU India 2026: Best Providers, Pricing & How to Choose",
+    "snippet": "Compare the top cloud GPU providers in India for 2026. NVIDIA H100, A100 & L40s from ₹39/hr. DPDP compliant, instant deploy, 99.9% uptime.",
+    "host_name": "cyfuture.ai",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://vast.ai/?srsltid=AfmBOoqRa30R9dowJtrhH7qyw7VGrgD3dLPruUUcEh7AMdv19S5so8NU",
+    "name": "Vast.ai: Rent GPUs",
+    "snippet": "Rent high-performance cloud GPUs at low cost with Vast.ai. Instantly deploy GPU rentals for AI, machine learning, deep learning, and rendering.",
+    "host_name": "vast.ai",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1p0l7hw/best_cloud_gpu_inference_option_costs_for_per",
+    "name": "Best Cloud GPU / inference option / costs for per hour agentic coding",
+    "snippet": "Because of batching and general market forces specific model hosts will always be cheaper than running the models yourself on rented gpus. https ... Missing: agent 2026",
+    "host_name": "www.reddit.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://infrabase.ai/compare/inference-apis",
+    "name": "Inference APIs Pricing Comparison 2026 - 51 Providers Compared",
+    "snippet": "Lightning fast inference. From: $0.02/megapixel. Genesis Cloud. European GPU cloud for AI training and inference powered by 100% green energy. From: $0.08/hr.",
+    "host_name": "infrabase.ai",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

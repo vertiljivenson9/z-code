@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://medium.com/@marc.bara.iniesta/the-code-that-nobody-owns-52d569332f5e",
+    "name": "The Code That Nobody Owns. An AI rewrote the core of Anthropic's",
+    "snippet": "Clean-room design has never been a defense against patent infringement, only copyright. If any of Claude Code's architectural patterns are ...",
+    "host_name": "medium.com",
+    "rank": 0,
+    "date": "Apr 7, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://paddo.dev/blog/claude-code-leak-harness-exposed",
+    "name": "The Claude Code Leak: What the Harness Actually Looks Like",
+    "snippet": "If Anthropic's copyright claim over Claude-authored code is legally murky, the entire DMCA strategy weakens. And if they argue a clean-room ...",
+    "host_name": "paddo.dev",
+    "rank": 1,
+    "date": "Apr 3, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.linkedin.com/pulse/claude-code-leaked-i-loved-what-found-fahim-ul-haq-hxcyc",
+    "name": "Claude Code leaked. And I loved what I found. - LinkedIn",
+    "snippet": "Sigrid Jin's claw-code, a clean-room Python rewrite, hit 50,000 stars in two hours, making it the fastest-growing repository in GitHub history.",
+    "host_name": "www.linkedin.com",
+    "rank": 2,
+    "date": "Apr 2, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.betterhackernews.com/item/47609294",
+    "name": "The Claude Code Leak | Better HN",
+    "snippet": "Legally, if the original source code is copyrighted then an agent rewriting it likely doesn't lose that copyright, but I wonder if GitHub ...",
+    "host_name": "www.betterhackernews.com",
+    "rank": 3,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://lunabase.ai/blog/the-legal-firestorm-behind-anthropic-s-claude-code-leak-dmca-overreach-ai-copyright-chaos-and-ipo-fallout",
+    "name": "The Legal Firestorm Behind Anthropic's Claude Code Leak",
+    "snippet": "Anthropic accidentally leaked 512000 lines of Claude Code source code, triggering 8100 DMCA takedowns and exposing critical legal questions ...",
+    "host_name": "lunabase.ai",
+    "rank": 4,
+    "date": "Apr 2, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://denser.ai/blog/claude-code-leak",
+    "name": "The Great Claude Code Leak of March 31, 2026 - Denser.ai",
+    "snippet": "The clean-room rewrite saga has opened a genuinely novel legal question: can AI-accelerated rewrites circumvent copyright? If a developer uses ...",
+    "host_name": "denser.ai",
+    "rank": 5,
+    "date": "Apr 5, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.businessinsider.com/anthropic-copyright-infringement-claude-code-2026-4",
+    "name": "Claude Code Leak Puts Anthropic on Other Side of the Copyright",
+    "snippet": "\"We issued a DMCA takedown against one repository hosting leaked Claude Code source code and its forks,\" an Anthropic spokesperson said ... Missing: clean room rewrite",
+    "host_name": "www.businessinsider.com",
+    "rank": 6,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://layer5.io/blog/engineering/the-claude-code-source-leak-512000-lines-a-missing-npmignore-and-the-fastest-growing-repo-in-github-history",
+    "name": "The Claude Code Source Leak - Layer5",
+    "snippet": "The clean-room rewrite strategy pioneered by claw-code creates a legal template that could reshape how code IP functions in the AI era. And ...",
+    "host_name": "layer5.io",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.binance.com/en/square/post/308107962681442",
+    "name": "Anthropic issues 8000+ copyright takedown requests after exposing",
+    "snippet": "Anthropic accidentally exposed all source code of its most profitable product, Claude Code, due to a misconfiguration during an npm release.",
+    "host_name": "www.binance.com",
+    "rank": 8,
+    "date": "Apr 1, 2026",
+    "favicon": ""
+  },
+  {
+    "url": "https://blog.gopenai.com/claude-code-leak-why-ai-is-breaking-software-defensibility-7ef65dc764c1",
+    "name": "Claude Code Leak: Why AI Is Breaking Software Defensibility",
+    "snippet": "This dynamic is illustrated by a high-velocity community rewrite effort that framed itself as a “clean-room Python rewrite” orchestrated with a ...",
+    "host_name": "blog.gopenai.com",
+    "rank": 9,
+    "date": "Mar 31, 2026",
+    "favicon": ""
+  }
+]
