@@ -1,4 +1,4 @@
-import ZAI from 'z-ai-web-dev-sdk';
+import { getZAI } from '@/lib/zai';
 
 const SYSTEM_PROMPT = `You are Z-Code, an elite AI coding assistant — the brain inside a powerful agent framework. You help users write, analyze, debug, and improve code.
 
@@ -38,7 +38,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const zai = await ZAI.create();
+    const zai = await getZAI();
 
     const stream = await zai.chat.completions.create({
       messages: [

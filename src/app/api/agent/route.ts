@@ -1,4 +1,4 @@
-import ZAI from 'z-ai-web-dev-sdk';
+import { getZAI } from '@/lib/zai';
 import { NextRequest } from 'next/server';
 import { getTools, findToolByName, getToolDefinitions } from '@/lib/tools/registry';
 import { buildSystemPrompt } from '@/lib/tools/system-prompt';
@@ -46,7 +46,7 @@ export async function POST(req: NextRequest) {
       return new Response(JSON.stringify({ error: 'Messages array is required' }), { status: 400, headers: { 'Content-Type': 'application/json' } });
     }
 
-    const zai = await ZAI.create();
+    const zai = await getZAI();
     const sessionId = generateId();
     const toolDefs = getTools();
     const llmTools = getToolDefinitions();
